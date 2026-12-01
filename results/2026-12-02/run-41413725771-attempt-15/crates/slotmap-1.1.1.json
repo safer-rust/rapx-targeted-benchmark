@@ -1,0 +1,28 @@
+{
+  "crate": "slotmap",
+  "crate_version": "1.1.1",
+  "rapx_version": "0.7.85",
+  "toolchain": "nightly-2026-11-30",
+  "status": "PARTIAL",
+  "declared_api_targets": 43,
+  "active_targets": 43,
+  "counts": {
+    "SOUND": 0,
+    "UNSOUND": 5,
+    "UNKNOWN": 37,
+    "NOT_RUN": 1
+  },
+  "percentages": {
+    "SOUND": 0.0,
+    "UNSOUND": 11.63,
+    "UNKNOWN": 86.05,
+    "NOT_RUN": 2.33
+  },
+  "observed_log_records": 42,
+  "ignored_log_records": 0,
+  "ignored_log_targets": [],
+  "exit_code": 0,
+  "timed_out": false,
+  "seconds": 444.99,
+  "finished_at": "2026-12-01T16:27:54.520402+00:00"
+}

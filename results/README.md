@@ -4,6 +4,7 @@ Results are grouped by run date in Asia/Shanghai time.
 
 | Date | Run | Commit | RAPx | Summary |
 |---|---:|---|---|---|
+| 2026-12-02 | [41413725771 (attempt 15)](https://github.com/safer-rust/rapx-targeted-benchmark/actions/runs/41413725771) | `d4ebc1a` | `0.7.85` | [results](2026-12-02/run-41413725771-attempt-15/summary.md) |
 | 2026-11-27 | [41413725771 (attempt 14)](https://github.com/safer-rust/rapx-targeted-benchmark/actions/runs/41413725771) | `d4ebc1a` | `0.7.83` | [results](2026-11-27/run-41413725771-attempt-14/summary.md) |
 | 2026-11-25 | [41413725771 (attempt 13)](https://github.com/safer-rust/rapx-targeted-benchmark/actions/runs/41413725771) | `d4ebc1a` | `0.7.82` | [results](2026-11-25/run-41413725771-attempt-13/summary.md) |
 | 2026-11-25 | [41413725771 (attempt 12)](https://github.com/safer-rust/rapx-targeted-benchmark/actions/runs/41413725771) | `d4ebc1a` | `0.7.81` | [results](2026-11-25/run-41413725771-attempt-12/summary.md) |

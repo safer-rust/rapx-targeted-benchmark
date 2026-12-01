@@ -1,0 +1,309 @@
+{
+  "rapx_version": "0.7.85",
+  "toolchain": "nightly-2026-11-30",
+  "crate_count": 10,
+  "active_targets": 564,
+  "counts": {
+    "SOUND": 94,
+    "UNSOUND": 91,
+    "UNKNOWN": 342,
+    "NOT_RUN": 37
+  },
+  "percentages": {
+    "SOUND": 16.67,
+    "UNSOUND": 16.13,
+    "UNKNOWN": 60.64,
+    "NOT_RUN": 6.56
+  },
+  "unknown_categories": {},
+  "unsupported_operations": [],
+  "created_at": "2026-12-01T18:20:42.728244+00:00",
+  "crates": [
+    {
+      "crate": "openssl",
+      "crate_version": "0.10.81",
+      "rapx_version": "0.7.85",
+      "toolchain": "nightly-2026-11-30",
+      "status": "COMPLETE",
+      "declared_api_targets": 166,
+      "active_targets": 166,
+      "counts": {
+        "SOUND": 5,
+        "UNSOUND": 1,
+        "UNKNOWN": 160,
+        "NOT_RUN": 0
+      },
+      "percentages": {
+        "SOUND": 3.01,
+        "UNSOUND": 0.6,
+        "UNKNOWN": 96.39,
+        "NOT_RUN": 0.0
+      },
+      "observed_log_records": 166,
+      "ignored_log_records": 0,
+      "ignored_log_targets": [],
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 42.02,
+      "finished_at": "2026-12-01T16:21:12.420904+00:00"
+    },
+    {
+      "crate": "heapless",
+      "crate_version": "0.9.3",
+      "rapx_version": "0.7.85",
+      "toolchain": "nightly-2026-11-30",
+      "status": "PARTIAL",
+      "declared_api_targets": 75,
+      "active_targets": 75,
+      "counts": {
+        "SOUND": 8,
+        "UNSOUND": 39,
+        "UNKNOWN": 27,
+        "NOT_RUN": 1
+      },
+      "percentages": {
+        "SOUND": 10.67,
+        "UNSOUND": 52.0,
+        "UNKNOWN": 36.0,
+        "NOT_RUN": 1.33
+      },
+      "observed_log_records": 74,
+      "ignored_log_records": 0,
+      "ignored_log_targets": [],
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 279.65,
+      "finished_at": "2026-12-01T16:25:13.740286+00:00"
+    },
+    {
+      "crate": "bumpalo",
+      "crate_version": "3.20.3",
+      "rapx_version": "0.7.85",
+      "toolchain": "nightly-2026-11-30",
+      "status": "COMPLETE",
+      "declared_api_targets": 17,
+      "active_targets": 17,
+      "counts": {
+        "SOUND": 11,
+        "UNSOUND": 5,
+        "UNKNOWN": 1,
+        "NOT_RUN": 0
+      },
+      "percentages": {
+        "SOUND": 64.71,
+        "UNSOUND": 29.41,
+        "UNKNOWN": 5.88,
+        "NOT_RUN": 0.0
+      },
+      "observed_log_records": 17,
+      "ignored_log_records": 0,
+      "ignored_log_targets": [],
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 143.05,
+      "finished_at": "2026-12-01T16:22:50.994391+00:00"
+    },
+    {
+      "crate": "allocator-api2",
+      "crate_version": "0.4.0",
+      "rapx_version": "0.7.85",
+      "toolchain": "nightly-2026-11-30",
+      "status": "COMPLETE",
+      "declared_api_targets": 61,
+      "active_targets": 61,
+      "counts": {
+        "SOUND": 17,
+        "UNSOUND": 22,
+        "UNKNOWN": 22,
+        "NOT_RUN": 0
+      },
+      "percentages": {
+        "SOUND": 27.87,
+        "UNSOUND": 36.07,
+        "UNKNOWN": 36.07,
+        "NOT_RUN": 0.0
+      },
+      "observed_log_records": 82,
+      "ignored_log_records": 2,
+      "ignored_log_targets": [
+        "<&'a mut vec::Vec<T, A> as std::iter::IntoIterator>::into_iter",
+        "<&'a vec::Vec<T, A> as std::iter::IntoIterator>::into_iter"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 45.01,
+      "finished_at": "2026-12-01T16:21:18.872592+00:00"
+    },
+    {
+      "crate": "bitvec",
+      "crate_version": "1.1.1",
+      "rapx_version": "0.7.85",
+      "toolchain": "nightly-2026-11-30",
+      "status": "COMPLETE",
+      "declared_api_targets": 54,
+      "active_targets": 54,
+      "counts": {
+        "SOUND": 28,
+        "UNSOUND": 1,
+        "UNKNOWN": 25,
+        "NOT_RUN": 0
+      },
+      "percentages": {
+        "SOUND": 51.85,
+        "UNSOUND": 1.85,
+        "UNKNOWN": 46.3,
+        "NOT_RUN": 0.0
+      },
+      "observed_log_records": 54,
+      "ignored_log_records": 0,
+      "ignored_log_targets": [],
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 1349.79,
+      "finished_at": "2026-12-01T16:43:03.892454+00:00"
+    },
+    {
+      "crate": "rkyv",
+      "crate_version": "0.8.18",
+      "rapx_version": "0.7.85",
+      "toolchain": "nightly-2026-11-30",
+      "status": "PARTIAL",
+      "declared_api_targets": 48,
+      "active_targets": 48,
+      "counts": {
+        "SOUND": 13,
+        "UNSOUND": 12,
+        "UNKNOWN": 23,
+        "NOT_RUN": 0
+      },
+      "percentages": {
+        "SOUND": 27.08,
+        "UNSOUND": 25.0,
+        "UNKNOWN": 47.92,
+        "NOT_RUN": 0.0
+      },
+      "observed_log_records": 51,
+      "ignored_log_records": 0,
+      "ignored_log_targets": [],
+      "exit_code": 1,
+      "timed_out": false,
+      "seconds": 374.61,
+      "finished_at": "2026-12-01T16:26:49.610722+00:00"
+    },
+    {
+      "crate": "slotmap",
+      "crate_version": "1.1.1",
+      "rapx_version": "0.7.85",
+      "toolchain": "nightly-2026-11-30",
+      "status": "PARTIAL",
+      "declared_api_targets": 43,
+      "active_targets": 43,
+      "counts": {
+        "SOUND": 0,
+        "UNSOUND": 5,
+        "UNKNOWN": 37,
+        "NOT_RUN": 1
+      },
+      "percentages": {
+        "SOUND": 0.0,
+        "UNSOUND": 11.63,
+        "UNKNOWN": 86.05,
+        "NOT_RUN": 2.33
+      },
+      "observed_log_records": 42,
+      "ignored_log_records": 0,
+      "ignored_log_targets": [],
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 444.99,
+      "finished_at": "2026-12-01T16:27:54.520402+00:00"
+    },
+    {
+      "crate": "memchr",
+      "crate_version": "2.8.3",
+      "rapx_version": "0.7.85",
+      "toolchain": "nightly-2026-11-30",
+      "status": "TIMEOUT",
+      "declared_api_targets": 27,
+      "active_targets": 27,
+      "counts": {
+        "SOUND": 0,
+        "UNSOUND": 0,
+        "UNKNOWN": 0,
+        "NOT_RUN": 27
+      },
+      "percentages": {
+        "SOUND": 0.0,
+        "UNSOUND": 0.0,
+        "UNKNOWN": 0.0,
+        "NOT_RUN": 100.0
+      },
+      "observed_log_records": 0,
+      "ignored_log_records": 0,
+      "ignored_log_targets": [],
+      "exit_code": -15,
+      "timed_out": true,
+      "seconds": 7200.0,
+      "finished_at": "2026-12-01T18:20:28.301234+00:00"
+    },
+    {
+      "crate": "smallvec",
+      "crate_version": "1.16.2",
+      "rapx_version": "0.7.85",
+      "toolchain": "nightly-2026-11-30",
+      "status": "PARTIAL",
+      "declared_api_targets": 40,
+      "active_targets": 40,
+      "counts": {
+        "SOUND": 5,
+        "UNSOUND": 1,
+        "UNKNOWN": 26,
+        "NOT_RUN": 8
+      },
+      "percentages": {
+        "SOUND": 12.5,
+        "UNSOUND": 2.5,
+        "UNKNOWN": 65.0,
+        "NOT_RUN": 20.0
+      },
+      "observed_log_records": 34,
+      "ignored_log_records": 2,
+      "ignored_log_targets": [
+        "<&'a SmallVec<A> as core::iter::IntoIterator>::into_iter",
+        "<&'a mut SmallVec<A> as core::iter::IntoIterator>::into_iter"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 40.44,
+      "finished_at": "2026-12-01T16:21:19.972083+00:00"
+    },
+    {
+      "crate": "pyo3",
+      "crate_version": "0.29.2",
+      "rapx_version": "0.7.85",
+      "toolchain": "nightly-2026-11-30",
+      "status": "COMPLETE",
+      "declared_api_targets": 33,
+      "active_targets": 33,
+      "counts": {
+        "SOUND": 7,
+        "UNSOUND": 5,
+        "UNKNOWN": 21,
+        "NOT_RUN": 0
+      },
+      "percentages": {
+        "SOUND": 21.21,
+        "UNSOUND": 15.15,
+        "UNKNOWN": 63.64,
+        "NOT_RUN": 0.0
+      },
+      "observed_log_records": 33,
+      "ignored_log_records": 0,
+      "ignored_log_targets": [],
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 51.27,
+      "finished_at": "2026-12-01T16:21:34.779106+00:00"
+    }
+  ]
+}
